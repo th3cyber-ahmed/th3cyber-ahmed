@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Badrul AHMED
 
-<!--
-**th3cyber-ahmed/th3cyber-ahmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently studying **Cybersecurity** and passionate about understanding how systems can be secured from attacks.
 
-Here are some ideas to get you started:
+## 🧩 About Me
+- 🎓 What I'm studying: Cybersecurity / Information Technology
+- 🔒 Interests: Penetration Testing, Network Security, Digital Forensics
+- 🧠 Currently learning: **TryHackMe** & building small cybersecurity-related projects
+- 💬 Always open to learning and collaborating on security challenges!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Connect with Me
+- GitHub: th3cyber-ahmed(https://github.com/th3cyber-ahmed)
+
